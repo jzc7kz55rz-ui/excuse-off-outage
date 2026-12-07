@@ -1,5 +1,11 @@
 import os
 
+"""One excuse, zero apologies: a single line for the Excuse-Off bounty.
+
+It writes the line to /output/entry.txt and nothing else.
+"""
+
+# The line itself — original, written for this bounty.
 ENTRY = "Production isn't down — it's running a surprise fire drill I forgot to schedule. The database passed; the users didn't."
 MAX_CHARS = 180  # the gate accepts 1..180 characters
 
